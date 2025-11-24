@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đơn Hàng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Chi Tiết & Theo Dõi Đơn Hàng</h1>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="donhang.html" class="active">Đơn hàng</a>
+      <a href="thanhtoan.html">Thanh toán</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>📦 Danh Sách Đơn Hàng</h2>
+    <table>
+      <tr>
+        <th>Mã đơn</th><th>Trạng thái</th><th>Vận chuyển</th><th>Thao tác</th>
+      </tr>
+      <tr>
+        <td>#1045</td><td>Hoàn thành</td><td>Giao nhanh</td><td><button disabled>Hủy</button></td>
+      </tr>
+      <tr>
+        <td>#1047</td><td>Đang xử lý</td><td>GHN</td><td><button>Hủy đơn</button></td>
+      </tr>
+      <tr>
+        <td>#1049</td><td>Đang giao</td><td>GHTK</td><td><button>Hủy đơn</button></td>
+      </tr>
+    </table>
+
+    <section class="tracking">
+      <h3>🚚 Theo Dõi Vận Chuyển</h3>
+      <p>Đơn #1049: Đã rời kho Hà Nội – Dự kiến giao ngày <strong>21/10/2025</strong>.</p>
+    </section>
+  </main>
+</body>
+</html>

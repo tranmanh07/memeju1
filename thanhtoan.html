@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh Toán</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Thanh Toán Trực Tuyến</h1>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="donhang.html">Đơn hàng</a>
+      <a href="thanhtoan.html" class="active">Thanh toán</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>💰 Chọn Phương Thức Thanh Toán</h2>
+
+    <form>
+      <label><input type="radio" name="pay" checked> Thanh toán thẻ Visa/Master</label>
+      <div class="logo-row">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" width="60">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" width="60">
+      </div>
+
+      <label><input type="radio" name="pay"> Thanh toán qua thẻ ATM</label>
+      <label><input type="radio" name="pay"> Quét mã MoMo</label>
+      <label><input type="radio" name="pay"> Quét mã QR AirPay</label>
+      <label><input type="radio" name="pay"> Internet Banking</label>
+
+      <br>
+      <label><input type="checkbox" required> Tôi đồng ý với điều khoản & điều kiện của website *</label>
+      <br><br>
+      <button type="submit">Xác Nhận Thanh Toán</button>
+    </form>
+
+    <section class="invoice">
+      <h3>🧾 Hóa Đơn Gần Đây</h3>
+      <ul>
+        <li>Đơn #1045 - 350.000đ - <a href="#">Tải hóa đơn PDF</a></li>
+        <li>Đơn #1042 - 120.000đ - <a href="#">Tải hóa đơn PDF</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
